@@ -690,7 +690,7 @@
               ? el(
                   "div",
                   { class: "field" },
-                  el("label", { for: "email", text: "Your email address" }),
+                  el("label", { for: "email", text: "Your university email address" }),
                   el("input", {
                     id: "email",
                     name: "email",
@@ -789,7 +789,7 @@
       if (!L.validEmail(email)) {
         error.textContent = email
           ? "That does not look like an email address. Check it and try again."
-          : "Enter your email address to start.";
+          : "Enter your university email address to start.";
         error.hidden = false;
         input.setAttribute("aria-invalid", "true");
         input.focus();
