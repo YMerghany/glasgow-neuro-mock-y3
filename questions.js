@@ -31,7 +31,8 @@ window.MOCK_PAPER = {
   // receives each finished attempt. While it is empty nothing is sent and
   // everything stays on the student's device.
   collectEmail: true,
-  resultsUrl: "",
+  resultsUrl:
+    "https://script.google.com/macros/s/AKfycbzMwYi_cz9Ax3hLguCWkrrQoZjCnnhDfG7XSK-kO8sXTZd1vEa3w_A2RON-l0IBIRer/exec",
 
   // Asked under the email box on the start screen. The student must choose
   // Yes or No to start. The answer goes to the results sheet in a column
